@@ -15,12 +15,12 @@ If the executable is used, a parameter file is used to provide the input to the 
 
 ## Simulation Parameters
 
-| Parameter                       | Explanation                                         | Value type       | Example     |
-| --------------------------------|:----------------------------------------- ----------|:-----------------|:------------|
-| Fixed Delta Time                | Delta time for PDE solver                            | Scaler           | 0.01       |
-| Solver Iteratoin Count          | Maximum number of iteration for solver               | Scaler (integer) | 20         |
-| Velocity Solver Iteration Count | Maximum number of iteration for velocity solver      | Scaler           | 0.6        |
-| Sleep Threshold                 | Minimum energy for a grain to be included in solver  | Scaler           | 0.6        |
+| Parameter                       | Explanation                                         | Value type       | Example    |
+| --------------------------------|:----------------------------------------- ----------|:-----------------|:-----------|
+| Fixed Delta Time                | Delta time for PDE solver                           | Scaler           | 0.01       |
+| Solver Iteratoin Count          | Maximum number of iteration for solver              | Scaler (integer) | 20         |
+| Velocity Solver Iteration Count | Maximum number of iteration for velocity solver     | Scaler           | 0.6        |
+| Sleep Threshold                 | Minimum energy for a grain to be included in solver | Scaler           | 0.6        |
 
 
 
