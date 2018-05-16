@@ -34,4 +34,4 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Shake Transversly               | Activate/deactivate transverse shaking              | Boolean          | False      |
 | Shake Rotationally              | Activate/deactivate rotational shaking              | Boolean          | False      |
 | Stabilize Camera                | Stabalize camera while shaking                      | Boolean          | True       |
-| Shaking Fraction                 | Stabalize camera while shaking                      | Boolean          | True       |
+| Shaking Fraction                 | Stabalize camera while shaking                     | Boolean          | True       |
