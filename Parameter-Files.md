@@ -45,3 +45,11 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Save Folder Name                | Folder name (inside the project folder)             | String           | Sim1       |
 | Create New Folder Automatically | Whether to create the save folder automatically     | Boolean          | True       |
 | Override Output Folder          | Whether to override the save folder if full         | Boolean          | True       |
+
+## Particle Groups
+| Parameter                       | Explanation                                         | Value type       | Example    |
+| --------------------------------|:----------------------------------------------------|:-----------------|:-----------|
+| Use Volume Proportion           | Whether the PDFs define # of particles or volume    | Boolean          | False      |
+| Grain Count Goal                | Total number of grains in the simulation            | Integer          | 1000       |
+| Number of Beds                  | Number of beds simulated                            | Integer          | 1          |
+
