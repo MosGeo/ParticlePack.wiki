@@ -28,7 +28,6 @@ If the executable is used, a parameter file is used to provide the input to the 
 
 ## Shaking Parameters
 
-
 | Parameter                       | Explanation                                         | Value type       | Example    |
 | --------------------------------|:----------------------------------------------------|:-----------------|:-----------|
 | Shake Transversly               | Activate/deactivate transverse shaking              | Boolean          | False      |
@@ -36,3 +35,13 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Stabilize Camera                | Stabalize camera while shaking                      | Boolean          | True       |
 | Shaking Fraction                | Fraction with respect to radius (higher: more shake)| Float (fraction) | 0.001      |
 | Shaking Roation Fraction        | Fraction with respect to Angle (higher: more shake) | Float (fraction) | 0.001      |
+
+## Folders Parameters
+
+| Parameter                       | Explanation                                         | Value type       | Example    |
+| --------------------------------|:----------------------------------------------------|:-----------------|:-----------|
+| Project Folder Path             | Folder path for PDFs and Output folder will be      | String           | ./         |
+| PDF Folder Name                 | PDF Folder name  (inside the project folder)        | String           | PDFs       |
+| Save Folder Name                | Folder name (inside the project folder)             | String           | Sim1       |
+| Create New Folder Automatically | Whether to create the save folder automatically     | Boolean          | True       |
+| Override Output Folder          | Whether to override the save folder if full         | Boolean          | True       |
