@@ -2,9 +2,9 @@ If the executable is used, a parameter file is used to provide the input to the 
 
 ## Container Parameters
 
-| Shortcut                   | Functionality                                    | Value type       | Example         |
+| Parameter                  | Explanation                                      | Value type       | Example         |
 | ---------------------------|:-------------------------------------------------|:-----------------|:----------------|
-| Container type             | Geometry description                             | Box/Cylinder     | Box             |
+| Container Type             | Geometry description                             | Box/Cylinder     | Box             |
 | Container Scale            | Size in x, y, and z                              | 3D vector        | [5 5 5]         |
 | Container Dynamic Friction | Dynamic friction (0: no friction)                | Scaler           | 0.6             |
 | Container Static Friction  | Static friction (0: no friction)                 | Scaler           | 0.6             |
@@ -12,6 +12,15 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Modify Scale Automatically | Resize the container based on the grain volume   | Boolean          | True            |
 | Estimated Porosity         | Estimated porosity used in automatic rescaling   | scaler (fraction | 0.45            |
 | Buffer Length              | Edge to exclude in the deposition                | Scaler (fraction)| 0.1             |
+
+## Simulation Parameters
+
+| Parameter                       | Explanation                                         | Value type       | Example     |
+| --------------------------------|:----------------------------------------- ----------|:-----------------|:------------|
+| Fixed Delta Time                | Delta time for PDE solver                            | Scaler           | 0.01       |
+| Solver Iteratoin Count          | Maximum number of iteration for solver               | Scaler (integer) | 20         |
+| Velocity Solver Iteration Count | Maximum number of iteration for velocity solver      | Scaler           | 0.6        |
+| Sleep Threshold                 | Minimum energy for a grain to be included in solver  | Scaler           | 0.6        |
 
 
 
