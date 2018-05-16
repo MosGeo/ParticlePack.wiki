@@ -2,9 +2,10 @@ If the executable is used, a parameter file is used to provide the input to the 
 
 ## Container Parameters
 
-| Shortcut              | Functionality                  | Values |
-| ---------------------------|:-------------------------------|:-------|
-| Container type             | Reset view                     | Box/Cylinder  |
-| Container Scale            | Move point of view             |        |
-| Container Dynamic Friction | Rotate point of view           |        |
-| PageUp, PageDown      | Zoom in/out                    |        |
+| Shortcut                   | Functionality                      | Value type     | Example         |
+| ---------------------------|:-----------------------------------|:---------------|:----------------|
+| Container type             | Geometry description               | Box/Cylinder   | Box             |
+| Container Scale            | Size in x, y, and z                | 3D vector      | [5 5 5]         |
+| Container Dynamic Friction | Dynamic friction (0: no friction)                | scaler         | 0.6             |
+| Container Static Friction  | Static friction (0: no friction)                 | scaler         | 0.6             |
+| Container Bounciness       | Coefficient of restitution (0: inelastic         | scaler         | 0.3             |
