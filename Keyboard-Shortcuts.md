@@ -13,6 +13,7 @@
 | ------------- |:-------------------------------|:----- |
 | R             | On/off Automatic deposition    |       |
 | E             | One step deposition            |       |
+| L             | Lid on/off                     |       |
 
 ## Shaking
 
