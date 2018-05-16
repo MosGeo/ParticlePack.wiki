@@ -21,6 +21,10 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Solver Iteratoin Count          | Maximum number of iteration for solver              | Scaler (integer) | 20         |
 | Velocity Solver Iteration Count | Maximum number of iteration for velocity solver     | Scaler           | 0.6        |
 | Sleep Threshold                 | Minimum energy for a grain to be included in solver | Scaler           | 0.6        |
+| Bounce Threshold                | Minimum velocity for grains to bounce of each other | Scaler           | 20         |
+| Time Scale                      | Increase simulation speed (does not effect solver)  | Scaler           | 3          |
+| Target Frame Rate               | Target frame rate                                   | Scaler (integer) | 30         |
+| Contact Offset                  | Grains distance collision is activiated             | Scaler           | 0.01       |
 
 
 
