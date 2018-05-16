@@ -1,23 +1,25 @@
-## Camera
+## View
 
-| Shortcut      | Functionality                  | Notes |
-| ------------- |:-------------------------------|:----- |
-| R             | On/Off Automatic deposition    |       |
-| E             | One step deposition            |       |
+| Shortcut              | Functionality                  | Notes |
+| ----------------------|:-------------------------------|:----- |
+| Tab                   | Reset view                     |       |
+| w,s,a,d               | Move point of view             |       |
+| ↑,↓,←,→               | Rotate point of view           |       |
+| PageUp, PageDown      | Zoom in/out                    |       |
 
 ## Deposition
 
 | Shortcut      | Functionality                  | Notes |
 | ------------- |:-------------------------------|:----- |
-| R             | On/Off Automatic deposition    |       |
+| R             | On/off Automatic deposition    |       |
 | E             | One step deposition            |       |
 
 ## Shaking
 
 | Shortcut      | Functionality                  | Notes |
 | ------------- |:-------------------------------|:----- |
-| K             | On/Off translational shaking   |       |
-| M             | On/Off rotational shaking      |       |
+| K             | On/off translational shaking   |       |
+| M             | On/off rotational shaking      |       |
 | J             | Increase translational shaking |       |
 | H             | Decrease translational shaking |       |
 | N             | Increase rotational shaking    |       |
