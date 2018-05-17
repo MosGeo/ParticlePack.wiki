@@ -54,6 +54,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Number of Beds                  | Number of beds simulated                            | Integer          | 1          |
 
 ## Bed x
+
 | Parameter                        | Explanation                                         | Value type       | Example    |
 | ---------------------------------|:----------------------------------------------------|:-----------------|:-----------|
 | Bed x Name                       | Name                                                | String           | Bed 1      |
@@ -63,6 +64,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Bed x Disappear After Deposition | Grains disappear after depostion (still saved)      | Boolean          | False      |
 
 ## Bed x Grain y
+
 | Parameter                        | Explanation                                      | Value type       | Example       |
 | ---------------------------------|:-------------------------------------------------|:-----------------|:--------------|
 | Bed x Grain y Name                    | Name                                        | String           | Bed 1         |
@@ -83,6 +85,16 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Bed x Grain y Color Type              | Size, Base, Secondary, Random               | (Selection)      | Size          |
 | Bed x Grain y Base Color              | First color in RGB (0-255)                  | 3D Vector        | [255 128 0]   |
 | Bed x Grain y Secondary Color         | Coefficient of restitution (0: in elastic)  | 3D Vector        | [255 128 0]   |
+
+
+## Deposition Parameters
+
+| Parameter                       | Explanation                                         | Value type       | Example    |
+| --------------------------------|:----------------------------------------------------|:-----------------|:-----------|
+| Automatic Deposition            | Deposit grains automatically                        | Boolean          | True       |
+| Deposition Rate Per Sec         | Number of grains created per seconds                | Scaler           | 10         |
+| Save Rock Automatically         | Save the data automatically after deposition        | Boolean          | False      |
+| Exit Automatically              | Exit the program after simulation is completed?     | Boolean          | False      |
 
 
 
