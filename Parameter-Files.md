@@ -94,6 +94,9 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Automatic Deposition            | Deposit grains automatically                        | Boolean          | True       |
 | Deposition Rate Per Sec         | Number of grains created per seconds                | Scaler           | 10         |
 | Save Rock Automatically         | Save the data automatically after deposition        | Boolean          | False      |
+| Save Data File                  | Save meta data when saving is activated             | Boolean          | True       |
+| Save Rock File                  | Save mesh data for the whole grain pack             | Boolean          | True       |
+| Save Grains File                | Save separate mesh data for each grain              | Boolean          | True       |
 | Exit Automatically              | Exit the program after simulation is completed?     | Boolean          | False      |
 
 
