@@ -5,7 +5,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Parameter                  | Explanation                                      | Value type       | Example         |
 | ---------------------------|:-------------------------------------------------|:-----------------|:----------------|
 | Container Type             | Geometry description                             | Box/Cylinder     | Box             |
-| Container Scale            | Size in x, y, and z                              | 3D vector        | [5 5 5]         |
+| Container Scale            | Size in x, y, and z                              | 3D Vector        | [5 5 5]         |
 | Container Dynamic Friction | Dynamic friction (0: no friction)                | Scaler           | 0.6             |
 | Container Static Friction  | Static friction (0: no friction)                 | Scaler           | 0.6             |
 | Container Bounciness       | Coefficient of restitution (0: in elastic)       | Scaler (fraction)| 0.3             |
@@ -74,10 +74,15 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Bed x Grain y Exact Vertical Creation | Grains created at exactly the same heights? | Boolean          | False         |
 | Bed x Grain y Disappear At Bottom     | Grains disappear if they hit the bottom     | Boolean          | False         |
 | Bed x Grain y Proportion              | Proportion of all grain group in this bed   | Scaler (fraction)| 0.6           |
-| Bed 1 Grain 1 Deposition Type         | Fining Upward, Coarsening upward, or Random | (FU, CU, Random) | Fining Upward |
-| Bed 1 Grain 1 Dynamic Friction        | Dynamic friction (0: no friction)           | Scaler           | 0.6           |
-| Bed 1 Grain 1 Static Friction         | Static friction (0: no friction)            | Scaler           | 0.6           |
-| Bed 1 Grain 1 Bounciness              | Coefficient of restitution (0: in elastic)  | Scaler           | 0.2           |
+| Bed x Grain y Deposition Type         | Fining Upward, Coarsening upward, or Random | (FU, CU, Random) | Fining Upward |
+| Bed x Grain y Dynamic Friction        | Dynamic friction (0: no friction)           | Scaler           | 0.6           |
+| Bed x Grain y Static Friction         | Static friction (0: no friction)            | Scaler           | 0.6           |
+| Bed x Grain y Bounciness              | Coefficient of restitution (0: in elastic)  | Scaler           | 0.2           |
+| Bed x Grain y Friction Combine        | Average, Minimum, Maximum, Multiply         | (Selection)      | Average       |
+| Bed x Grain y Bounce Combine          | Average, Minimum, Maximum, Multiply         | (Selection)      | Average       |
+| Bed x Grain y Color Type              | Size, Base, Secondary, Random               | (Selection)      | Size          |
+| Bed x Grain y Base Color              | First color in RGB (0-255)                  | 3D Vector        | [255 128 0]   |
+| Bed x Grain y Secondary Color         | Coefficient of restitution (0: in elastic)  | 3D Vector        | [255 128 0]   |
 
 
 
