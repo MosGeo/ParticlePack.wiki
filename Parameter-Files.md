@@ -10,7 +10,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Container Static Friction  | Static friction (0: no friction)                 | Scaler           | 0.6             |
 | Container Bounciness       | Coefficient of restitution (0: in elastic)       | Scaler (fraction)| 0.3             |
 | Modify Scale Automatically | Resize the container based on the grain volume   | Boolean          | True            |
-| Estimated Porosity         | Estimated porosity used in automatic rescaling   | scaler (fraction | 0.45            |
+| Estimated Porosity         | Estimated porosity used in automatic rescaling   | Scaler (fraction)| 0.45            |
 | Buffer Length              | Edge to exclude in the deposition                | Scaler (fraction)| 0.1             |
 
 ## Simulation Parameters
@@ -33,8 +33,8 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Shake Transversly               | Activate/deactivate transverse shaking              | Boolean          | False      |
 | Shake Rotationally              | Activate/deactivate rotational shaking              | Boolean          | False      |
 | Stabilize Camera                | Stabalize camera while shaking                      | Boolean          | True       |
-| Shaking Fraction                | Fraction with respect to radius (higher: more shake)| Float (fraction) | 0.001      |
-| Shaking Roation Fraction        | Fraction with respect to Angle (higher: more shake) | Float (fraction) | 0.001      |
+| Shaking Fraction                | Fraction with respect to radius (higher: more shake)| Scaler (fraction)| 0.001      |
+| Shaking Roation Fraction        | Fraction with respect to Angle (higher: more shake) | Scaler (fraction)| 0.001      |
 
 ## Folders Parameters
 
@@ -52,4 +52,14 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Use Volume Proportion           | Whether the PDFs define # of particles or volume    | Boolean          | False      |
 | Grain Count Goal                | Total number of grains in the simulation            | Integer          | 1000       |
 | Number of Beds                  | Number of beds simulated                            | Integer          | 1          |
+
+## Bed x
+| Parameter                        | Explanation                                         | Value type       | Example    |
+| ---------------------------------|:----------------------------------------------------|:-----------------|:-----------|
+| Bed x Name                       | Name                                                | String           | Bed 1      |
+| Bed x Proportion                 | Proportion of all beds                              | Scaler (fraction)| 0.5        |
+| Bed x Wait After Deposition      | Wait after depostion to let grains settle           | Scaler           | 10         |
+| Bed x Cement After Deposition    | Stop grains from movement after depostion           | Boolean          | False      |
+| Bed x Disappear After Deposition | Grains disappear after depostion (still saved)      | Boolean          | False      |
+
 
