@@ -62,4 +62,23 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Bed x Cement After Deposition    | Stop grains from movement after depostion           | Boolean          | False      |
 | Bed x Disappear After Deposition | Grains disappear after depostion (still saved)      | Boolean          | False      |
 
+## Bed x Grain y
+| Parameter                        | Explanation                                      | Value type       | Example       |
+| ---------------------------------|:-------------------------------------------------|:-----------------|:--------------|
+| Bed x Grain y Name                    | Name                                        | String           | Bed 1         |
+| Bed x Grain y Type                    | Grain type                                  | Sphere/Realistic | Sphere        |
+| Bed x Grain y Parameters              | Parameters related to realistic grains      | String           | (see below)   |
+| Bed x Grain y PDF                     | PDF file name used for this grain group     | String           | Mono          |
+| Bed x Grain y PDF Multiplier          | Quick operation on PDF grain size: multiply | Scaler           | 1             |
+| Bed x Grain y PDF Offset              | Quick operation on PDF grain size: add      | Scaler           | 0             |
+| Bed x Grain y Exact Vertical Creation | Grains created at exactly the same heights? | Boolean          | False         |
+| Bed x Grain y Disappear At Bottom     | Grains disappear if they hit the bottom     | Boolean          | False         |
+| Bed x Grain y Proportion              | Proportion of all grain group in this bed   | Scaler (fraction)| 0.6           |
+| Bed 1 Grain 1 Deposition Type         | Fining Upward, Coarsening upward, or Random | (FU, CU, Random) | Fining Upward |
+| Bed 1 Grain 1 Dynamic Friction        | Dynamic friction (0: no friction)           | Scaler           | 0.6           |
+| Bed 1 Grain 1 Static Friction         | Static friction (0: no friction)            | Scaler           | 0.6           |
+| Bed 1 Grain 1 Bounciness              | Coefficient of restitution (0: in elastic)  | Scaler           | 0.2           |
+
+
+
 
