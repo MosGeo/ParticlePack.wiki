@@ -1,11 +1,13 @@
 ## View
 
-| Shortcut              | Functionality                  | Notes |
-| ----------------------|:-------------------------------|:----- |
-| Tab                   | Reset view                     |       |
-| w,s,a,d               | Move point of view             |       |
-| ↑,↓,←,→               | Rotate point of view           |       |
-| PageUp, PageDown      | Zoom in/out                    |       |
+| Shortcut              | Functionality          | Notes |
+| ----------------------|:-----------------------|:----- |
+| Tab                   | Reset view             |       |
+| w,s,a,d               | Move point of view     |       |
+| Up,Down,Left,Right    | Rotate point of view   |       |
+| PageUp, PageDown      | Zoom in/out            |       |
+| p			| Switch background color|       |
+| o                     | Hide/show container    |       |
 
 ## Deposition
 
