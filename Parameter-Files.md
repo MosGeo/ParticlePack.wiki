@@ -12,6 +12,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 | Modify Scale Automatically | Resize the container based on the grain volume   | Boolean          | True            |
 | Estimated Porosity         | Estimated porosity used in automatic rescaling   | Scaler (fraction)| 0.45            |
 | Buffer Length              | Edge to exclude in the deposition                | Scaler (fraction)| 0.1             |
+| Background Color           | Color of the background of the software          | Vector           | [0 0 0]         |
 
 ## Simulation Parameters
 
@@ -30,7 +31,7 @@ If the executable is used, a parameter file is used to provide the input to the 
 
 | Parameter                       | Explanation                                         | Value type       | Example    |
 | --------------------------------|:----------------------------------------------------|:-----------------|:-----------|
-| Shake Transversly               | Activate/deactivate transverse shaking              | Boolean          | False      |
+| Shake Transversely              | Activate/deactivate transverse shaking              | Boolean          | False      |
 | Shake Rotationally              | Activate/deactivate rotational shaking              | Boolean          | False      |
 | Stabilize Camera                | Stabalize camera while shaking                      | Boolean          | True       |
 | Shaking Fraction                | Fraction with respect to radius (higher: more shake)| Scaler (fraction)| 0.001      |
